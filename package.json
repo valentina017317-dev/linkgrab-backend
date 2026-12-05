@@ -1,0 +1,14 @@
+
+{
+  "name": "linkgrab-backend",
+  "version": "1.0.0",
+  "description": "LinkGrab URL resolver API",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "cors": "^2.8.5"
+  }
+}
